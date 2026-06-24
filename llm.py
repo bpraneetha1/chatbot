@@ -7,7 +7,7 @@ import urllib.error
 
 # Paste your OpenRouter key here (starts with "sk-or-..."). Leave it as ""
 # to fall back to the OPENROUTER_API_KEY environment variable instead.
-API_KEY = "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"
+API_KEY = ""
 
 
 ENDPOINT = "https://openrouter.ai/api/v1/chat/completions"
