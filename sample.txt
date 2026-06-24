@@ -1,0 +1,183 @@
+=== Section 1 ===
+
+The Eiffel Tower is located in Paris, France. It was completed in 1889 for the World's Fair. It stands 330 metres tall and was designed by Gustave Eiffel's company. For 41 years it was the tallest man-made structure in the world until the Chrysler Building was finished in New York in 1930.
+
+The Eiffel Tower is made of wrought iron and weighs around 10,100 tonnes. It is repainted every seven years to protect it from rust, a job that requires about 60 tonnes of paint. Visitors can climb 1,665 steps to reach the top, or take one of the lifts that run up the legs of the tower.
+
+Paris, the capital of France, sits on the river Seine. It is famous for museums such as the Louvre, which houses the Mona Lisa, and for landmarks like Notre-Dame cathedral and the Arc de Triomphe. The city is often called the City of Light, a name dating from the Age of Enlightenment.
+
+Bananas are a good source of potassium and are usually yellow when ripe. They grow in large clusters on plants that are technically giant herbs, not trees. India and China are among the largest producers of bananas in the world, though much of the export trade comes from Latin America.
+
+A medium banana contains roughly 100 calories and provides vitamin B6, vitamin C, and dietary fibre. Athletes often eat bananas before exercise because the natural sugars give quick energy and the potassium helps prevent muscle cramps during long efforts.
+
+Apples are another popular fruit, grown in temperate regions around the world. There are more than 7,500 known cultivars of apples. They keep well in cold storage, which is why fresh apples are available all year round in most supermarkets.
+
+The Sun is the star at the centre of our solar system. It is a nearly perfect sphere of hot plasma, and its energy comes from nuclear fusion of hydrogen into helium in its core. Light from the Sun takes about eight minutes and twenty seconds to reach Earth.
+
+Mars is the fourth planet from the Sun and is often called the Red Planet because of iron oxide on its surface. It has the largest volcano in the solar system, Olympus Mons, which is nearly three times the height of Mount Everest, and a canyon system called Valles Marineris.
+
+The Moon is Earth's only natural satellite. Its gravitational pull causes the ocean tides. The same side of the Moon always faces Earth because its rotation period matches its orbital period, a phenomenon known as tidal locking.
+
+A central processing unit, or CPU, executes the instructions of a computer program. Modern CPUs contain billions of transistors and can perform billions of operations per second. They are often described as the brain of the computer, coordinating every other component.
+
+Random access memory, or RAM, is volatile memory that stores data the CPU needs quickly. Unlike a hard drive, RAM loses its contents when the power is turned off. More RAM generally lets a computer run more programs at once without slowing down.
+
+The internet is a global network of interconnected computers that communicate using standard protocols. The World Wide Web, invented by Tim Berners-Lee in 1989, is a system of linked documents accessed over the internet through web browsers.
+
+The Great Wall of China is a series of fortifications built across the northern borders of ancient China to protect against invasions. Construction spanned many centuries, with much of the surviving wall dating from the Ming dynasty between the 14th and 17th centuries.
+
+The Roman Empire was one of the largest empires in ancient history. At its height it controlled territory across Europe, North Africa, and the Middle East. Roman engineering gave us roads, aqueducts, and a form of concrete that still stands today.
+
+The printing press, developed by Johannes Gutenberg around 1440, revolutionised the spread of information in Europe. Books became cheaper to produce, literacy rose, and ideas could travel faster than ever before across the continent.
+
+The Amazon rainforest is the largest tropical rainforest on Earth, covering much of the Amazon basin in South America. It is home to an enormous variety of plant and animal species and plays an important role in regulating the global climate.
+
+Honeybees play a crucial role in pollinating crops and wild plants. A single hive can contain tens of thousands of bees, organised around a single queen. The workers communicate the location of food using a movement called the waggle dance.
+
+Mount Everest, located in the Himalayas on the border of Nepal and Tibet, is the highest mountain above sea level at 8,849 metres. Climbers face extreme cold, thin air, and dangerous weather on the journey to its summit each season.
+
+Water covers about 71 percent of the Earth's surface and is essential to all known forms of life. The water cycle moves it continuously between the oceans, the atmosphere, and the land through evaporation, condensation, and precipitation.
+
+Electricity is the flow of electric charge, usually carried by electrons moving through a conductor such as copper wire. Power stations generate it by spinning turbines, which can be driven by steam, falling water, wind, or other sources.
+
+The human heart beats around 100,000 times a day, pumping blood through a network of vessels that, if laid end to end, would stretch tens of thousands of kilometres. It has four chambers that keep oxygen-rich and oxygen-poor blood separate.
+
+Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen. It is the foundation of most food chains and is responsible for the oxygen that animals breathe.
+
+=== Section 2 ===
+
+The Eiffel Tower is located in Paris, France. It was completed in 1889 for the World's Fair. It stands 330 metres tall and was designed by Gustave Eiffel's company. For 41 years it was the tallest man-made structure in the world until the Chrysler Building was finished in New York in 1930.
+
+The Eiffel Tower is made of wrought iron and weighs around 10,100 tonnes. It is repainted every seven years to protect it from rust, a job that requires about 60 tonnes of paint. Visitors can climb 1,665 steps to reach the top, or take one of the lifts that run up the legs of the tower.
+
+Paris, the capital of France, sits on the river Seine. It is famous for museums such as the Louvre, which houses the Mona Lisa, and for landmarks like Notre-Dame cathedral and the Arc de Triomphe. The city is often called the City of Light, a name dating from the Age of Enlightenment.
+
+Bananas are a good source of potassium and are usually yellow when ripe. They grow in large clusters on plants that are technically giant herbs, not trees. India and China are among the largest producers of bananas in the world, though much of the export trade comes from Latin America.
+
+A medium banana contains roughly 100 calories and provides vitamin B6, vitamin C, and dietary fibre. Athletes often eat bananas before exercise because the natural sugars give quick energy and the potassium helps prevent muscle cramps during long efforts.
+
+Apples are another popular fruit, grown in temperate regions around the world. There are more than 7,500 known cultivars of apples. They keep well in cold storage, which is why fresh apples are available all year round in most supermarkets.
+
+The Sun is the star at the centre of our solar system. It is a nearly perfect sphere of hot plasma, and its energy comes from nuclear fusion of hydrogen into helium in its core. Light from the Sun takes about eight minutes and twenty seconds to reach Earth.
+
+Mars is the fourth planet from the Sun and is often called the Red Planet because of iron oxide on its surface. It has the largest volcano in the solar system, Olympus Mons, which is nearly three times the height of Mount Everest, and a canyon system called Valles Marineris.
+
+The Moon is Earth's only natural satellite. Its gravitational pull causes the ocean tides. The same side of the Moon always faces Earth because its rotation period matches its orbital period, a phenomenon known as tidal locking.
+
+A central processing unit, or CPU, executes the instructions of a computer program. Modern CPUs contain billions of transistors and can perform billions of operations per second. They are often described as the brain of the computer, coordinating every other component.
+
+Random access memory, or RAM, is volatile memory that stores data the CPU needs quickly. Unlike a hard drive, RAM loses its contents when the power is turned off. More RAM generally lets a computer run more programs at once without slowing down.
+
+The internet is a global network of interconnected computers that communicate using standard protocols. The World Wide Web, invented by Tim Berners-Lee in 1989, is a system of linked documents accessed over the internet through web browsers.
+
+The Great Wall of China is a series of fortifications built across the northern borders of ancient China to protect against invasions. Construction spanned many centuries, with much of the surviving wall dating from the Ming dynasty between the 14th and 17th centuries.
+
+The Roman Empire was one of the largest empires in ancient history. At its height it controlled territory across Europe, North Africa, and the Middle East. Roman engineering gave us roads, aqueducts, and a form of concrete that still stands today.
+
+The printing press, developed by Johannes Gutenberg around 1440, revolutionised the spread of information in Europe. Books became cheaper to produce, literacy rose, and ideas could travel faster than ever before across the continent.
+
+The Amazon rainforest is the largest tropical rainforest on Earth, covering much of the Amazon basin in South America. It is home to an enormous variety of plant and animal species and plays an important role in regulating the global climate.
+
+Honeybees play a crucial role in pollinating crops and wild plants. A single hive can contain tens of thousands of bees, organised around a single queen. The workers communicate the location of food using a movement called the waggle dance.
+
+Mount Everest, located in the Himalayas on the border of Nepal and Tibet, is the highest mountain above sea level at 8,849 metres. Climbers face extreme cold, thin air, and dangerous weather on the journey to its summit each season.
+
+Water covers about 71 percent of the Earth's surface and is essential to all known forms of life. The water cycle moves it continuously between the oceans, the atmosphere, and the land through evaporation, condensation, and precipitation.
+
+Electricity is the flow of electric charge, usually carried by electrons moving through a conductor such as copper wire. Power stations generate it by spinning turbines, which can be driven by steam, falling water, wind, or other sources.
+
+The human heart beats around 100,000 times a day, pumping blood through a network of vessels that, if laid end to end, would stretch tens of thousands of kilometres. It has four chambers that keep oxygen-rich and oxygen-poor blood separate.
+
+Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen. It is the foundation of most food chains and is responsible for the oxygen that animals breathe.
+
+=== Section 3 ===
+
+The Eiffel Tower is located in Paris, France. It was completed in 1889 for the World's Fair. It stands 330 metres tall and was designed by Gustave Eiffel's company. For 41 years it was the tallest man-made structure in the world until the Chrysler Building was finished in New York in 1930.
+
+The Eiffel Tower is made of wrought iron and weighs around 10,100 tonnes. It is repainted every seven years to protect it from rust, a job that requires about 60 tonnes of paint. Visitors can climb 1,665 steps to reach the top, or take one of the lifts that run up the legs of the tower.
+
+Paris, the capital of France, sits on the river Seine. It is famous for museums such as the Louvre, which houses the Mona Lisa, and for landmarks like Notre-Dame cathedral and the Arc de Triomphe. The city is often called the City of Light, a name dating from the Age of Enlightenment.
+
+Bananas are a good source of potassium and are usually yellow when ripe. They grow in large clusters on plants that are technically giant herbs, not trees. India and China are among the largest producers of bananas in the world, though much of the export trade comes from Latin America.
+
+A medium banana contains roughly 100 calories and provides vitamin B6, vitamin C, and dietary fibre. Athletes often eat bananas before exercise because the natural sugars give quick energy and the potassium helps prevent muscle cramps during long efforts.
+
+Apples are another popular fruit, grown in temperate regions around the world. There are more than 7,500 known cultivars of apples. They keep well in cold storage, which is why fresh apples are available all year round in most supermarkets.
+
+The Sun is the star at the centre of our solar system. It is a nearly perfect sphere of hot plasma, and its energy comes from nuclear fusion of hydrogen into helium in its core. Light from the Sun takes about eight minutes and twenty seconds to reach Earth.
+
+Mars is the fourth planet from the Sun and is often called the Red Planet because of iron oxide on its surface. It has the largest volcano in the solar system, Olympus Mons, which is nearly three times the height of Mount Everest, and a canyon system called Valles Marineris.
+
+The Moon is Earth's only natural satellite. Its gravitational pull causes the ocean tides. The same side of the Moon always faces Earth because its rotation period matches its orbital period, a phenomenon known as tidal locking.
+
+A central processing unit, or CPU, executes the instructions of a computer program. Modern CPUs contain billions of transistors and can perform billions of operations per second. They are often described as the brain of the computer, coordinating every other component.
+
+Random access memory, or RAM, is volatile memory that stores data the CPU needs quickly. Unlike a hard drive, RAM loses its contents when the power is turned off. More RAM generally lets a computer run more programs at once without slowing down.
+
+The internet is a global network of interconnected computers that communicate using standard protocols. The World Wide Web, invented by Tim Berners-Lee in 1989, is a system of linked documents accessed over the internet through web browsers.
+
+The Great Wall of China is a series of fortifications built across the northern borders of ancient China to protect against invasions. Construction spanned many centuries, with much of the surviving wall dating from the Ming dynasty between the 14th and 17th centuries.
+
+The Roman Empire was one of the largest empires in ancient history. At its height it controlled territory across Europe, North Africa, and the Middle East. Roman engineering gave us roads, aqueducts, and a form of concrete that still stands today.
+
+The printing press, developed by Johannes Gutenberg around 1440, revolutionised the spread of information in Europe. Books became cheaper to produce, literacy rose, and ideas could travel faster than ever before across the continent.
+
+The Amazon rainforest is the largest tropical rainforest on Earth, covering much of the Amazon basin in South America. It is home to an enormous variety of plant and animal species and plays an important role in regulating the global climate.
+
+Honeybees play a crucial role in pollinating crops and wild plants. A single hive can contain tens of thousands of bees, organised around a single queen. The workers communicate the location of food using a movement called the waggle dance.
+
+Mount Everest, located in the Himalayas on the border of Nepal and Tibet, is the highest mountain above sea level at 8,849 metres. Climbers face extreme cold, thin air, and dangerous weather on the journey to its summit each season.
+
+Water covers about 71 percent of the Earth's surface and is essential to all known forms of life. The water cycle moves it continuously between the oceans, the atmosphere, and the land through evaporation, condensation, and precipitation.
+
+Electricity is the flow of electric charge, usually carried by electrons moving through a conductor such as copper wire. Power stations generate it by spinning turbines, which can be driven by steam, falling water, wind, or other sources.
+
+The human heart beats around 100,000 times a day, pumping blood through a network of vessels that, if laid end to end, would stretch tens of thousands of kilometres. It has four chambers that keep oxygen-rich and oxygen-poor blood separate.
+
+Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen. It is the foundation of most food chains and is responsible for the oxygen that animals breathe.
+
+=== Section 4 ===
+
+The Eiffel Tower is located in Paris, France. It was completed in 1889 for the World's Fair. It stands 330 metres tall and was designed by Gustave Eiffel's company. For 41 years it was the tallest man-made structure in the world until the Chrysler Building was finished in New York in 1930.
+
+The Eiffel Tower is made of wrought iron and weighs around 10,100 tonnes. It is repainted every seven years to protect it from rust, a job that requires about 60 tonnes of paint. Visitors can climb 1,665 steps to reach the top, or take one of the lifts that run up the legs of the tower.
+
+Paris, the capital of France, sits on the river Seine. It is famous for museums such as the Louvre, which houses the Mona Lisa, and for landmarks like Notre-Dame cathedral and the Arc de Triomphe. The city is often called the City of Light, a name dating from the Age of Enlightenment.
+
+Bananas are a good source of potassium and are usually yellow when ripe. They grow in large clusters on plants that are technically giant herbs, not trees. India and China are among the largest producers of bananas in the world, though much of the export trade comes from Latin America.
+
+A medium banana contains roughly 100 calories and provides vitamin B6, vitamin C, and dietary fibre. Athletes often eat bananas before exercise because the natural sugars give quick energy and the potassium helps prevent muscle cramps during long efforts.
+
+Apples are another popular fruit, grown in temperate regions around the world. There are more than 7,500 known cultivars of apples. They keep well in cold storage, which is why fresh apples are available all year round in most supermarkets.
+
+The Sun is the star at the centre of our solar system. It is a nearly perfect sphere of hot plasma, and its energy comes from nuclear fusion of hydrogen into helium in its core. Light from the Sun takes about eight minutes and twenty seconds to reach Earth.
+
+Mars is the fourth planet from the Sun and is often called the Red Planet because of iron oxide on its surface. It has the largest volcano in the solar system, Olympus Mons, which is nearly three times the height of Mount Everest, and a canyon system called Valles Marineris.
+
+The Moon is Earth's only natural satellite. Its gravitational pull causes the ocean tides. The same side of the Moon always faces Earth because its rotation period matches its orbital period, a phenomenon known as tidal locking.
+
+A central processing unit, or CPU, executes the instructions of a computer program. Modern CPUs contain billions of transistors and can perform billions of operations per second. They are often described as the brain of the computer, coordinating every other component.
+
+Random access memory, or RAM, is volatile memory that stores data the CPU needs quickly. Unlike a hard drive, RAM loses its contents when the power is turned off. More RAM generally lets a computer run more programs at once without slowing down.
+
+The internet is a global network of interconnected computers that communicate using standard protocols. The World Wide Web, invented by Tim Berners-Lee in 1989, is a system of linked documents accessed over the internet through web browsers.
+
+The Great Wall of China is a series of fortifications built across the northern borders of ancient China to protect against invasions. Construction spanned many centuries, with much of the surviving wall dating from the Ming dynasty between the 14th and 17th centuries.
+
+The Roman Empire was one of the largest empires in ancient history. At its height it controlled territory across Europe, North Africa, and the Middle East. Roman engineering gave us roads, aqueducts, and a form of concrete that still stands today.
+
+The printing press, developed by Johannes Gutenberg around 1440, revolutionised the spread of information in Europe. Books became cheaper to produce, literacy rose, and ideas could travel faster than ever before across the continent.
+
+The Amazon rainforest is the largest tropical rainforest on Earth, covering much of the Amazon basin in South America. It is home to an enormous variety of plant and animal species and plays an important role in regulating the global climate.
+
+Honeybees play a crucial role in pollinating crops and wild plants. A single hive can contain tens of thousands of bees, organised around a single queen. The workers communicate the location of food using a movement called the waggle dance.
+
+Mount Everest, located in the Himalayas on the border of Nepal and Tibet, is the highest mountain above sea level at 8,849 metres. Climbers face extreme cold, thin air, and dangerous weather on the journey to its summit each season.
+
+Water covers about 71 percent of the Earth's surface and is essential to all known forms of life. The water cycle moves it continuously between the oceans, the atmosphere, and the land through evaporation, condensation, and precipitation.
+
+Electricity is the flow of electric charge, usually carried by electrons moving through a conductor such as copper wire. Power stations generate it by spinning turbines, which can be driven by steam, falling water, wind, or other sources.
+
+The human heart beats around 100,000 times a day, pumping blood through a network of vessels that, if laid end to end, would stretch tens of thousands of kilometres. It has four chambers that keep oxygen-rich and oxygen-poor blood separate.
+
+Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen. It is the foundation of most food chains and is responsible for the oxygen that animals breathe.
